@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio Cá Nhân — Lê Đức Phát (26000576) — VNU1001_QHT14</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 16mm 15mm 18mm 15mm;
+    }
+    @page :first {
+      margin: 0;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', 'Be Vietnam Pro', Arial, sans-serif;
+      color: #1e293b;
+      font-size: 9.6pt;
+      line-height: 1.54;
+      background: #fff;
+    }
+
+    /* COVER PAGE */
+    .cover {
+      width: 210mm;
+      height: 297mm;
+      padding: 22mm 20mm 18mm 20mm;
+      background: linear-gradient(155deg, #0f2342 0%, #15345c 58%, #0d6962 100%);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover-top {
+      border-bottom: 1px solid rgba(255,255,255,0.22);
+      padding-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 9pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #cfe9e6;
+    }
+    .cover-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.28);
+      color: #d6fff9;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 8.8pt;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .cover h1 {
+      font-size: 27pt;
+      line-height: 1.18;
+      margin: 0 0 12px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .cover-sub {
+      font-size: 11.5pt;
+      color: rgba(255,255,255,0.86);
+      max-width: 158mm;
+      margin: 0 0 24px;
+      line-height: 1.6;
+    }
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 18px;
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+    .cover-field-label {
+      font-size: 7.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #a8dbd5;
+      margin-bottom: 2px;
+    }
+    .cover-field-val {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #fff;
+    }
+    .cover-toc {
+      background: rgba(10, 22, 42, 0.34);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 10px;
+      padding: 13px 16px;
+    }
+    .cover-toc-title {
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #f4d38c;
+      margin-bottom: 8px;
+    }
+    .cover-toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px 16px;
+      font-size: 8.7pt;
+      color: rgba(255,255,255,0.9);
+    }
+    .cover-foot {
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5pt;
+      color: rgba(255,255,255,0.78);
+    }
+
+    /* CONTENT SECTIONS */
+    .page-break { page-break-before: always; }
+    .avoid-break { break-inside: avoid; page-break-inside: avoid; }
+
+    .part-banner {
+      background: #0f2342;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .part-banner h2 {
+      margin: 0;
+      font-size: 13pt;
+      color: #fff;
+      font-weight: 800;
+    }
+    .part-banner span {
+      font-size: 8pt;
+      background: rgba(255,255,255,0.16);
+      padding: 3px 9px;
+      border-radius: 999px;
+      color: #d6fff9;
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 10.6pt;
+      color: #0f2342;
+      margin: 11px 0 5px;
+      border-left: 3.5px solid #0d7a6f;
+      padding-left: 8px;
+    }
+    h4 {
+      font-size: 9.6pt;
+      color: #0f2342;
+      margin: 8px 0 4px;
+    }
+    p { margin: 0 0 7px; text-align: justify; }
+    ul, ol { margin: 0 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; }
+
+    .box {
+      background: #f5f7fa;
+      border: 1px solid #dbe3ee;
+      border-radius: 7px;
+      padding: 9px 11px;
+      margin-bottom: 9px;
+    }
+    .box-teal {
+      background: #ebf7f5;
+      border-left: 3.5px solid #0d7a6f;
+      border-radius: 0 7px 7px 0;
+      padding: 8px 11px;
+      margin-bottom: 9px;
+    }
+    .box-gold {
+      background: #fdf6e7;
+      border-left: 3.5px solid #b87d1e;
+      border-radius: 0 7px 7px 0;
+      padding: 8px 11px;
+      margin-bottom: 9px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+
+    pre.code {
+      background: #0f1b2d;
+      color: #e2ecf8;
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 7.7pt;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      margin: 5px 0 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.9pt;
+      margin: 5px 0 8px;
+    }
+    th {
+      background: #0f2342;
+      color: #fff;
+      font-weight: 700;
+      padding: 4px 5.5px;
+      text-align: left;
+      border: 1px solid #0f2342;
+    }
+    td {
+      padding: 3.6px 5.5px;
+      border: 1px solid #d5dee8;
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+
+    .badge-high { background: #dcfce7; color: #166534; font-weight: 700; padding: 1px 5px; border-radius: 4px; font-size: 7.4pt; }
+    .badge-mid  { background: #fef3c7; color: #92400e; font-weight: 700; padding: 1px 5px; border-radius: 4px; font-size: 7.4pt; }
+    .badge-low  { background: #fee2e2; color: #991b1b; font-weight: 700; padding: 1px 5px; border-radius: 4px; font-size: 7.4pt; }
+
+    .fig-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 7px 0; }
+    .fig-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 7px 0; }
+    figure {
+      margin: 0;
+      border: 1px solid #d5dee8;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #f8fafc;
+      break-inside: avoid;
+    }
+    figure img {
+      width: 100%;
+      height: 112px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    figure.tall img {
+      height: 145px;
+      object-fit: contain;
+      background: #141820;
+    }
+    figure figcaption {
+      padding: 4px 6px;
+      font-size: 7.5pt;
+      color: #475569;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .poster-row {
+      display: grid;
+      grid-template-columns: 62mm 1fr;
+      gap: 12px;
+      align-items: start;
+      margin-top: 6px;
+    }
+    .poster-box {
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .poster-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .poster-cap {
+      font-size: 7.5pt;
+      text-align: center;
+      padding: 4px 6px;
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .principles-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin: 6px 0 8px;
+    }
+    .p-card {
+      border: 1px solid #dbe3ee;
+      background: #f8fafc;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 8.3pt;
+    }
+    .p-card strong { color: #0f2342; }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 8px 0 11px;
+    }
+    .kpi {
+      border: 1px solid #dbe3ee;
+      border-radius: 7px;
+      padding: 8px;
+      text-align: center;
+      background: #f8fafc;
+    }
+    .kpi-num { font-size: 14pt; font-weight: 800; color: #0f2342; }
+    .kpi-num span { color: #0d7a6f; }
+    .kpi-lbl { font-size: 7.5pt; color: #526277; margin-top: 2px; }
+  </style>
+</head>
+<body>
+
+  <!-- ================= TRANG BÌA ================= -->
+  <section class="cover">
+    <div class="cover-top">
+      <span>Đại học Quốc gia Hà Nội · VNU1001_QHT14</span>
+      <span>Học kỳ I · Năm học 2026–2027</span>
+    </div>
+
+    <div>
+      <div class="cover-badge">Bài tập Dự án Cá nhân · Digital Portfolio</div>
+      <h1>PORTFOLIO KỸ THUẬT SỐ<br/>NHẬP MÔN CÔNG NGHỆ SỐ &amp; ỨNG DỤNG TRÍ TUỆ NHÂN TẠO</h1>
+      <p class="cover-sub">
+        Hệ thống hóa toàn bộ quy trình thực hành, sản phẩm học thuật, sáng tạo nội dung với AI tạo sinh và bộ nguyên tắc liêm chính học thuật từ Bài 1 đến Bài 6 cùng Dự án mở rộng chuyên ngành Khoa học Vật liệu (Bài 7).
+      </p>
+
+      <div class="cover-grid">
+        <div>
+          <div class="cover-field-label">Sinh viên thực hiện</div>
+          <div class="cover-field-val">Lê Đức Phát</div>
+        </div>
+        <div>
+          <div class="cover-field-label">Mã số sinh viên (MSSV)</div>
+          <div class="cover-field-val">26000576</div>
+        </div>
+        <div>
+          <div class="cover-field-label">Lớp học phần</div>
+          <div class="cover-field-val">VNU1001_QHT14</div>
+        </div>
+        <div>
+          <div class="cover-field-label">Ngành / Định hướng</div>
+          <div class="cover-field-val">Khoa học Vật liệu (Vật liệu tiên tiến &amp; Năng lượng)</div>
+        </div>
+        <div style="grid-column: 1 / -1;">
+          <div class="cover-field-label">Nền tảng Website Portfolio trực tuyến</div>
+          <div class="cover-field-val" style="font-size: 9.4pt; font-weight: 600;">
+            Website đa trang (index.html · du-an.html · tong-ket.html) kèm toàn bộ minh chứng &amp; 8 tệp PDF gốc
+          </div>
+        </div>
+      </div>
+
+      <div class="cover-toc">
+        <div class="cover-toc-title">Cấu trúc hồ sơ Portfolio (Đáp ứng trọn vẹn Yêu cầu Sản phẩm &amp; Mức 4 — Xuất sắc)</div>
+        <ul>
+          <li><strong>Phần I.</strong> Trang Giới thiệu &amp; Định hướng cá nhân</li>
+          <li><strong>Phần II.5.</strong> Bài 5 (Mục 5.4): Sáng tạo Infographic Cà phê VN</li>
+          <li><strong>Phần II.1.</strong> Bài 1 (Mục 1.4): Quản trị tệp tin &amp; thư mục</li>
+          <li><strong>Phần II.6.</strong> Bài 6 (Mục 6.4): AI có trách nhiệm &amp; 7 Nguyên tắc</li>
+          <li><strong>Phần II.2.</strong> Bài 2 (Mục 2.4): Thẩm định 20 nguồn học thuật</li>
+          <li><strong>Phần II.7.</strong> Bài 7 (Mở rộng): Tổng quan Si/Graphene (AI)</li>
+          <li><strong>Phần II.3.</strong> Bài 3 (Mục 3.4): Prompt Engineering học thuật</li>
+          <li><strong>Phần III.</strong> Trang Tổng kết &amp; Tuyên bố Liêm chính học thuật</li>
+          <li><strong>Phần II.4.</strong> Bài 4 (Mục 4.4): Hợp tác trực tuyến (Trello/Zalo)</li>
+          <li><strong>Phụ lục.</strong> Danh mục tệp minh chứng &amp; PDF lưu trữ đính kèm</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cover-foot">
+      <span>Bản xuất PDF phục vụ lưu trữ hồ sơ &amp; công nhận kết quả dự án cá nhân</span>
+      <span>Hà Nội, tháng 12 năm 2026</span>
+    </div>
+  </section>
+
+  <!-- ================= PHẦN I: TRANG GIỚI THIỆU ================= -->
+  <section>
+    <div class="part-banner">
+      <h2>PHẦN I · TRANG GIỚI THIỆU CÁ NHÂN &amp; MỤC TIÊU PORTFOLIO</h2>
+      <span>Trang 1 · Giới thiệu</span>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-num">07<span>/07</span></div><div class="kpi-lbl">Dự án hoàn thành (B1–B6 + B7 chuyên sâu)</div></div>
+      <div class="kpi"><div class="kpi-num">26<span>+</span></div><div class="kpi-lbl">Nguồn học thuật &amp; bài báo bình duyệt</div></div>
+      <div class="kpi"><div class="kpi-num">07</div><div class="kpi-lbl">Nguyên tắc cá nhân AI có trách nhiệm</div></div>
+      <div class="kpi"><div class="kpi-num">100<span>%</span></div><div class="kpi-lbl">Tuân thủ minh bạch &amp; liêm chính</div></div>
+    </div>
+
+    <div class="grid-3">
+      <div class="box">
+        <h4 style="margin-top:0;">1. Giới thiệu bản thân</h4>
+        <p>Tôi là <strong>Lê Đức Phát</strong> (MSSV: <strong>26000576</strong>), sinh viên lớp học phần <strong>VNU1001_QHT14</strong>, chuyên ngành <strong>Khoa học Vật liệu</strong> (định hướng Vật liệu tiên tiến &amp; Năng lượng).</p>
+        <p style="margin-bottom:0;"><strong>Sở thích &amp; thế mạnh:</strong> Nghiên cứu vật liệu nano – lượng tử và pin Lithium-ion thế hệ mới; lập trình C/C++/Python; thiết kế mạch cơ bản (KiCad); thử nghiệm tối ưu hóa Prompt Engineering và tìm hiểu văn hóa cà phê Việt Nam.</p>
+      </div>
+      <div class="box">
+        <h4 style="margin-top:0;">2. Mục tiêu học tập &amp; Định hướng</h4>
+        <ul style="margin-bottom:0;">
+          <li><strong>Ngắn hạn:</strong> Làm chủ kỹ năng tổ chức dữ liệu, tìm kiếm học thuật, viết prompt có cấu trúc và cộng tác trực tuyến.</li>
+          <li><strong>Trung hạn:</strong> Tham gia nghiên cứu khoa học sinh viên về anode Si/Graphene và vật liệu nano lượng tử, ứng dụng AI hỗ trợ tổng quan tài liệu chuẩn xác.</li>
+          <li><strong>Dài hạn:</strong> Trở thành nhà nghiên cứu/kỹ sư vật liệu hiện đại, làm chủ công cụ số với chuẩn mực liêm chính học thuật cao nhất.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4 style="margin-top:0;">3. Mục tiêu của Portfolio</h4>
+        <ul style="margin-bottom:0;">
+          <li>Tổng hợp và thể hiện trọn vẹn năng lực số đã lĩnh hội từ học phần <em>Nhập môn Công nghệ số và Ứng dụng AI</em>.</li>
+          <li>Minh bạch hóa quy trình thực hiện (từ bản nháp, kiểm chứng đến sản phẩm cuối), không chỉ trưng bày kết quả.</li>
+          <li>Lưu trữ khoa học hồ sơ học tập cá nhân trên cả nền tảng web và PDF để dễ dàng truy cập, chia sẻ và kế thừa.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Bản đồ tổng quan 7 bài tập thành phần tích hợp trong Portfolio</h3>
+    <table>
+      <thead>
+        <tr><th>Bài</th><th>Nội dung theo chương trình</th><th>Sản phẩm / Kết quả cốt lõi của Lê Đức Phát</th><th>Tệp đính kèm</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Bài 1</strong></td><td>Mục 1.4 — Tệp tin &amp; Thư mục</td><td>Cấu trúc <span style="font-family:Consolas;">ThucHanh_LEDUCPHAT\TAILIEU</span>, 5 quy tắc đặt tên tệp, 11 ảnh minh chứng xóa/khôi phục.</td><td>11 ảnh PNG</td></tr>
+        <tr><td><strong>Bài 2</strong></td><td>Mục 2.4 — Tìm kiếm &amp; Đánh giá nguồn</td><td>Toán tử tìm kiếm &amp; ma trận 5 tiêu chí (25đ) thẩm định 20 nguồn về <em>Vật liệu nano lượng tử</em> (11 Cao, 8 TB, 1 Thấp).</td><td>B2 (PDF 15tr)</td></tr>
+        <tr><td><strong>Bài 3</strong></td><td>Mục 3.4 — Viết Prompt hiệu quả</td><td>Đối chứng Basic vs. Structured XML Prompt cho tóm tắt <em>Giếng thế lượng tử</em> &amp; giải thích <em>MO Theory</em> (LaTeX).</td><td>2 PDF + 5 ảnh</td></tr>
+        <tr><td><strong>Bài 4</strong></td><td>Mục 4.4 — Hợp tác trực tuyến</td><td>Vai trò Trưởng nhóm 2 điều phối chuyến đi 24/11/2026 qua bảng Trello <em>"Nhiệm vụ 24/11"</em>, Zalo &amp; Google Drive.</td><td>B4 PDF + 5 ảnh</td></tr>
+        <tr><td><strong>Bài 5</strong></td><td>Mục 5.4 — Sáng tạo nội dung AI</td><td>Infographic V3 1080×1920 px <em>"Cà phê Việt Nam: Từ hạt đến ly"</em> (Claude, ChatGPT Images, Gemini; AI 45% / Cá nhân 55%).</td><td>Infographic + PDF 17tr</td></tr>
+        <tr><td><strong>Bài 6</strong></td><td>Mục 6.4 — AI có trách nhiệm</td><td>Phân tích TT 49/2026 &amp; QĐ 2793, thực hành luận 600 từ (AI ~10%), Bộ 7 nguyên tắc cá nhân &amp; Infographic 2400×3600 px.</td><td>PDF 23tr + PNG</td></tr>
+        <tr><td><strong>Bài 7</strong></td><td>Mở rộng Chuyên ngành KHVL</td><td>Tổng quan tài liệu AI (Elicit &amp; Consensus) 6 bài báo bình duyệt 2015–2025 về <em>Anode Si/Graphene cho pin Li-ion</em>.</td><td>B7 (PDF 2tr)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ================= PHẦN II.1: BÀI 1 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.1 · BÀI 1 — THAO TÁC CƠ BẢN VỚI TỆP TIN VÀ THƯ MỤC</h2>
+      <span>Bài tập 1 · Mục 1.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu bài tập:</strong> Thành thạo thao tác khởi tạo, đặt tên, phân cấp thư mục, sao chép, di chuyển, xóa tạm/xóa vĩnh viễn và khôi phục tệp tin trên Windows; thiết lập cấu trúc thư mục tối ưu và bộ quy tắc đặt tên tệp khoa học.
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3>Cấu trúc thư mục tối ưu</h3>
+        <pre class="code">E:\
+└── ThucHanh_LEDUCPHAT\          # Phân vùng dữ liệu (tách ổ C:\)
+    ├── ghichuquantrong.txt      # Đổi tên từ ghichu.txt
+    └── TAILIEU\                 # Thư mục con lưu trữ tài liệu
+        ├── ghichuquantrong.txt  # Copy → Delete → Restore thành công
+        └── [DiChuyen.txt]       # Cut (Ctrl+X) → Shift+Delete
+
+# Chuẩn áp dụng cho toàn bộ học phần VNU1001_QHT14:
+VNU1001_QHT14_26000576\
+├── 01_BaiGiang\   ├── 02_BaiTap_B1-B7\   └── 03_Portfolio_Final\</pre>
+      </div>
+      <div>
+        <h3>Bộ 5 quy tắc đặt tên tệp cá nhân</h3>
+        <ul>
+          <li><strong>Cấu trúc chuẩn:</strong> <span style="font-family:Consolas;">[MaBai]_[NoiDung]_[HoTen]_[vX].[ext]</span>.</li>
+          <li><strong>Không dấu tiếng Việt, không khoảng trắng:</strong> Dùng <span style="font-family:Consolas;">_</span> hoặc <span style="font-family:Consolas;">-</span> để an toàn tuyệt đối trên URL, lệnh terminal và Git.</li>
+          <li><strong>Loại bỏ ký tự đặc biệt:</strong> Không dùng ngoặc kép thông minh hoặc <span style="font-family:Consolas;">\ / : * ? &lt; &gt; |</span>.</li>
+          <li><strong>Đánh số 2 chữ số (01_, 02_):</strong> Đảm bảo sắp xếp đúng trình tự tiến độ.</li>
+          <li><strong>Lưu trữ tại ổ dữ liệu E:\ &amp; sao lưu đám mây:</strong> Phòng ngừa mất dữ liệu khi hệ điều hành gặp sự cố.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Tóm tắt quy trình thực hiện &amp; Ảnh chụp minh họa thực tế</h3>
+    <p>Quá trình thực hành gồm 11 bước liên hoàn: tạo <span style="font-family:Consolas;">ThucHanh_LEDUCPHAT</span> trên ổ E:\ → tạo <span style="font-family:Consolas;">ghichu.txt</span> và đổi tên thành <span style="font-family:Consolas;">ghichuquantrong.txt</span> → tạo thư mục con <span style="font-family:Consolas;">TAILIEU</span> → sao chép tệp vào trong → cắt di chuyển (<span style="font-family:Consolas;">Cut Ctrl+X</span>) <span style="font-family:Consolas;">DiChuyen.txt</span> → xóa tạm (<span style="font-family:Consolas;">Delete</span>) <span style="font-family:Consolas;">ghichuquantrong.txt</span> và xóa vĩnh viễn (<span style="font-family:Consolas;">Shift+Delete</span>) <span style="font-family:Consolas;">DiChuyen.txt</span> → truy cập <span style="font-family:Consolas;">shell:RecycleBinFolder</span> và khôi phục (<span style="font-family:Consolas;">Restore</span>) thành công <span style="font-family:Consolas;">ghichuquantrong.txt</span>.</p>
+
+    <div class="fig-grid-3">
+      <figure><img src="assets/images/b1/01-tao-thu-muc-ThucHanh_LEDUCPHAT.png" /><figcaption><strong>1.1:</strong> Tạo thư mục ThucHanh_LEDUCPHAT trên E:\</figcaption></figure>
+      <figure><img src="assets/images/b1/03-doi-ten-ghichuquantrong.png" /><figcaption><strong>1.2:</strong> Đổi tên ghichu.txt → ghichuquantrong.txt</figcaption></figure>
+      <figure><img src="assets/images/b1/04-tao-thu-muc-TAILIEU.png" /><figcaption><strong>1.3:</strong> Tạo thư mục con TAILIEU</figcaption></figure>
+      <figure><img src="assets/images/b1/06-cat-di-chuyen-DiChuyen.png" /><figcaption><strong>1.4:</strong> Cut (Ctrl+X) di chuyển DiChuyen.txt</figcaption></figure>
+      <figure><img src="assets/images/b1/09-xoa-vinh-vien-DiChuyen.png" /><figcaption><strong>1.5:</strong> Xác nhận xóa vĩnh viễn (Shift+Delete)</figcaption></figure>
+      <figure><img src="assets/images/b1/11-khoi-phuc-ghichuquantrong.png" /><figcaption><strong>1.6:</strong> Khôi phục (Restore) từ Recycle Bin</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ================= PHẦN II.2: BÀI 2 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.2 · BÀI 2 — TÌM KIẾM &amp; ĐÁNH GIÁ THÔNG TIN HỌC THUẬT</h2>
+      <span>Bài tập 2 · Mục 2.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu &amp; Phạm vi:</strong> Sử dụng toán tử tìm kiếm nâng cao và thang chấm 5 tiêu chí (25 điểm) để thẩm định độ tin cậy của <strong>20 nguồn học thuật (2014–2026)</strong> về 4 họ vật liệu nano cho công nghệ lượng tử: chấm lượng tử bán dẫn (Nobel Hóa học 2023), tâm khuyết tật NV kim cương, bộ phát vật liệu 2D (hBN, TMD) và dây nano Majorana.
+    </div>
+
+    <pre class="code"># Truy vấn toán tử nâng cao trên Google Scholar, Crossref/OpenAlex, arXiv &amp; OSTI:
+("semiconductor spin qubits" OR "single-photon emitters") AND ("quantum dots" OR "hBN" OR "NV center") 2014..2026
+("Majorana zero modes" AND "InAs-Al") (site:nature.com OR site:arxiv.org) filetype:pdf
+"National Quantum Initiative" budget FY2025 site:quantum.gov filetype:pdf</pre>
+
+    <p><strong>Thang đánh giá 5 tiêu chí (1–5đ/tiêu chí):</strong> <strong>TG</strong> (Tác giả), <strong>NXB</strong> (Nơi xuất bản/Bình duyệt), <strong>PP</strong> (Phương pháp), <strong>TD</strong> (Trích dẫn — quy ước 3* nếu thuộc chỉ mục Crossref/OpenAlex, 2* nếu không), <strong>CN</strong> (Cập nhật). <em>Xếp loại:</em> Cao ≥20đ; Trung bình 14–19đ; Thấp ≤13đ. <strong>Quy tắc phản biện:</strong> Nếu PP=2 vì kết luận cốt lõi đang tranh cãi, nguồn không được xếp Cao (áp dụng cho bài Microsoft Azure Quantum 2025 trên <em>Nature</em>).</p>
+
+    <table>
+      <thead>
+        <tr><th>#</th><th>Nguồn (Trích ngắn)</th><th>Loại nguồn</th><th>TG</th><th>NXB</th><th>PP</th><th>TD</th><th>CN</th><th>Xếp loại</th><th>Nhận xét cốt lõi</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Burkard et al. (2023), <em>Rev. Mod. Phys.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>5 (1.276)</td><td>5</td><td><span class="badge-high">Cao (25)</span></td><td>Tiên phong qubit spin; nặng toán.</td></tr>
+        <tr><td>2</td><td>Montblanch et al. (2023), <em>Nat. Nanotechnol.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>4 (173)</td><td>5</td><td><span class="badge-high">Cao (24)</span></td><td>Cập nhật nhất vật liệu 2D (hBN/TMD).</td></tr>
+        <tr><td>3</td><td>Aharonovich et al. (2016), <em>Nat. Photon.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>5 (2.362)</td><td>3</td><td><span class="badge-high">Cao (23)</span></td><td>Kinh điển, trích dẫn cao nhất danh mục.</td></tr>
+        <tr><td>4</td><td>Senellart et al. (2017), <em>Nat. Nanotechnol.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>5 (1.735)</td><td>3</td><td><span class="badge-high">Cao (23)</span></td><td>Mạnh về đơn photon; lưu ý lợi ích Quandela.</td></tr>
+        <tr><td>5</td><td>García de Arquer et al. (2021), <em>Science</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>3*</td><td>4</td><td><span class="badge-high">Cao (22)</span></td><td>Toàn cảnh chấm lượng tử; bản mở OSTI.</td></tr>
+        <tr><td>6</td><td>Nobel Committee for Chemistry (2023)</td><td>Học viện KH</td><td>5</td><td>5</td><td>4</td><td>3*</td><td>5</td><td><span class="badge-high">Cao (22)</span></td><td>Tài liệu Nobel 2023 chính thức, toàn văn mở.</td></tr>
+        <tr><td>7</td><td>Liu &amp; Hersam (2019), <em>Nat. Rev. Mater.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>3*</td><td>3</td><td><span class="badge-high">Cao (21)</span></td><td>Hệ thống vật liệu 2D; phần tô-pô đã cũ.</td></tr>
+        <tr><td>8</td><td>Atatüre et al. (2018), <em>Nat. Rev. Mater.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>3*</td><td>3</td><td><span class="badge-high">Cao (21)</span></td><td>So sánh kim cương, SiC, 2D (có Wrachtrup).</td></tr>
+        <tr><td>9</td><td>Lutchyn et al. (2018), <em>Nat. Rev. Mater.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>4</td><td>4 (868)</td><td>3</td><td><span class="badge-high">Cao (21)</span></td><td>Dây nano InAs–Al; tác giả chính tại Microsoft.</td></tr>
+        <tr><td>10</td><td>Schirhagl et al. (2014), <em>Annu. Rev. Phys. Chem.</em></td><td>Tổng quan</td><td>5</td><td>5</td><td>5</td><td>3*</td><td>2</td><td><span class="badge-high">Cao (20)</span></td><td>Nền tảng cảm biến tâm NV (ETH Zürich).</td></tr>
+        <tr><td>11</td><td>Tran et al. (2016), <em>Nat. Nanotechnol.</em></td><td>Thực nghiệm</td><td>5</td><td>5</td><td>4</td><td>3*</td><td>3</td><td><span class="badge-high">Cao (20)</span></td><td>Báo cáo đầu tiên đơn photon nhiệt độ phòng hBN.</td></tr>
+        <tr><td>12</td><td>Michler (ed.) (2017), <em>Springer</em></td><td>Sách CK</td><td>5</td><td>4</td><td>4</td><td>3*</td><td>3</td><td><span class="badge-mid">TB (19)</span></td><td>13 chương nhập môn; chỉ qua biên tập.</td></tr>
+        <tr><td>13</td><td>Legg (2025), <em>arXiv:2503.08944</em></td><td>Preprint</td><td>4</td><td>3</td><td>4</td><td>3*</td><td>5</td><td><span class="badge-mid">TB (19)</span></td><td>Phản biện độc lập Topological Gap Protocol.</td></tr>
+        <tr><td>14</td><td>Microsoft Azure Quantum (2025), <em>Nature</em></td><td>Tranh cãi</td><td>4</td><td>5</td><td><strong>2</strong></td><td>3*</td><td>5</td><td><span class="badge-mid">TB (19*)</span></td><td>Bị hạ hạng do biên tập Nature &amp; Legg tranh cãi.</td></tr>
+        <tr><td>15</td><td>NSTC (2024), <em>NQI FY2025</em></td><td>Chính phủ</td><td>4</td><td>5</td><td>3</td><td>2*</td><td>4</td><td><span class="badge-mid">TB (18)</span></td><td>Ngân sách lượng tử Mỹ FY2019–FY2025.</td></tr>
+        <tr><td>16</td><td>Scheidsteger &amp; Haunschild (2022), <em>STI</em></td><td>Hội nghị</td><td>4</td><td>3</td><td>4</td><td>3*</td><td>3</td><td><span class="badge-mid">TB (17)</span></td><td>Hỗ trợ phương pháp chỉ mục OpenAlex.</td></tr>
+        <tr><td>17</td><td>APS Physics (2025), <em>Physics 18, 57</em></td><td>Báo chí KH</td><td>3</td><td>4</td><td>2</td><td>2*</td><td>5</td><td><span class="badge-mid">TB (16)</span></td><td>Tổng hợp chuyên gia về tuyên bố Microsoft.</td></tr>
+        <tr><td>18</td><td>McKinsey &amp; Company (2025)</td><td>Tư vấn</td><td>3</td><td>3</td><td>2</td><td>2*</td><td>5</td><td><span class="badge-mid">TB (15)</span></td><td>Dự báo 97 tỷ USD (2035); dữ liệu độc quyền.</td></tr>
+        <tr><td>19</td><td>Dương et al. (2023), <em>TC ĐH Duy Tân</em></td><td>Tiếng Việt</td><td>3</td><td>2</td><td>3</td><td>2*</td><td>5</td><td><span class="badge-mid">TB (15)</span></td><td>Chấm lượng tử carbon; ứng dụng sinh học.</td></tr>
+        <tr><td>20</td><td>Blog "Cơ học lượng tử..." (2013)</td><td>Blog</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td><span class="badge-low">Thấp (6)</span></td><td>Không rõ tác giả, không bình duyệt (đối chứng).</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2 avoid-break" style="margin-top: 8px;">
+      <div class="box">
+        <h4 style="margin-top:0;">Phân tích tổng hợp chất lượng 20 nguồn</h4>
+        <ul style="margin-bottom:0;">
+          <li><strong>11 nguồn Cao (20–25 điểm):</strong> Đều là tổng quan/thực nghiệm bình duyệt trên <em>Rev. Mod. Phys., Nature Photonics, Nature Nanotechnology, Science</em> và tài liệu chính thức Nobel Hóa học 2023.</li>
+          <li><strong>8 nguồn Trung bình (15–19 điểm):</strong> Gồm sách chuyên khảo Springer, preprint phản biện, báo cáo chính phủ Mỹ (NSTC), báo chí khoa học APS, dự báo McKinsey và bài báo tiếng Việt.</li>
+          <li><strong>1 nguồn Thấp (6 điểm):</strong> Blog đăng lại năm 2013 không rõ tác giả, được giữ lại làm chuẩn đối chứng nguồn kém tin cậy.</li>
+        </ul>
+      </div>
+      <div class="box-gold" style="margin-bottom:0;">
+        <h4 style="margin-top:0;">Điểm sáng tư duy phản biện học thuật</h4>
+        <p style="margin-bottom:0;">Thay vì chấm máy móc theo tên tạp chí, báo cáo đã áp dụng quy tắc trần <strong>PP = 2</strong> cho bài báo của <em>Microsoft Azure Quantum et al. (2025, Nature)</em> vì chính ban biên tập <em>Nature</em> ghi chú bằng chứng chưa xác nhận mode Majorana và TS. Henry Legg (ĐH St Andrews) công bố phân tích phản biện <em>Topological Gap Protocol</em>.</p>
+      </div>
+    </div>
+    <p style="font-size:8pt; color:#526277; text-align:left;"><em>Tệp sản phẩm gốc đính kèm trong bộ hồ sơ:</em> <span style="font-family:Consolas;">assets/docs/B2_DanhGiaNguonTin_VatLieuNanoLuongTu.pdf</span> (15 trang, đầy đủ phân tích điểm mạnh/yếu &amp; danh mục TLTK Harvard).</p>
+  </section>
+
+  <!-- ================= PHẦN II.3: BÀI 3 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.3 · BÀI 3 — VIẾT PROMPT HIỆU QUẢ CHO TÁC VỤ HỌC TẬP</h2>
+      <span>Bài tập 2 · Mục 3.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu &amp; Quy trình:</strong> Thử nghiệm đối chứng <strong>Basic Prompt</strong> vs. <strong>Advanced Structured XML Prompt</strong> trên 2 tác vụ Hóa học &amp; Vật lý lượng tử: (1) Tóm tắt tài liệu khoa học (<span style="font-family:Consolas;">chuyen-de-gieng-the.pdf</span>) và (2) Giải thích Lý thuyết Orbital phân tử (<em>MO Theory</em>), từ đó rút ra nguyên tắc tối ưu hóa Prompt chống ảo giác.
+    </div>
+
+    <table>
+      <thead>
+        <tr><th style="width:17%;">Tiêu chí</th><th style="width:36%;">Basic Prompt (Ban đầu)</th><th style="width:47%;">Advanced / Structured Prompt (Cải tiến)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Cấu trúc đầu vào</strong></td>
+          <td>Ngắn, chung chung: <em>"Summarize the following academic article..."</em>; <em>"Explain MO theory in simple terms"</em>.</td>
+          <td>Phân vùng XML chặt chẽ: <span style="font-family:Consolas;">&lt;role&gt;</span> (PhD / Giảng viên 15 năm), <span style="font-family:Consolas;">&lt;task&gt;</span>, <span style="font-family:Consolas;">&lt;learner&gt;</span>, <span style="font-family:Consolas;">&lt;process&gt;</span> 2–3 bước, <span style="font-family:Consolas;">&lt;rules&gt;</span>, <span style="font-family:Consolas;">&lt;example&gt;</span> Few-Shot, <span style="font-family:Consolas;">&lt;check&gt;</span>.</td>
+        </tr>
+        <tr>
+          <td><strong>Độ sâu &amp; Kết quả</strong></td>
+          <td>Tóm tắt 2 đoạn chung chung; giải thích 4 gạch đầu dòng nhận biết bề mặt, không công thức định lượng.</td>
+          <td>Tóm tắt tách rõ 5 Claim + công thức <i>E</i><sub>n</sub> = <i>h</i><sup>2</sup><i>n</i><sup>2</sup>/8<i>ma</i><sup>2</sup>, hệ số xuyên hầm <i>D</i>; giải thích MO Theory có det(<b>H</b>−<i>E</i><b>S</b>)=0, bài giải tay H<sub>2</sub><sup>+</sup>, Analogy Breakpoint &amp; câu hỏi He<sub>2</sub>.</td>
+        </tr>
+        <tr>
+          <td><strong>Kiểm soát ảo giác</strong></td>
+          <td>Dễ suy diễn ngoài nguồn, không chỉ rõ mục/phương trình gốc.</td>
+          <td>Quy trình <span style="font-family:Consolas;">&lt;analysis&gt;</span> → <span style="font-family:Consolas;">&lt;summary&gt;</span> buộc dẫn chứng mục gốc và tách bạch <em>Demonstrated vs. Speculated</em> + <em>Reader's note</em>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box-gold">
+      <strong>4 Nguyên tắc vàng viết Prompt hiệu quả rút ra:</strong> (1) Phân vùng cấu trúc bằng thẻ XML; (2) Gán thái độ phản biện vào vai trò ("precise and skeptical, never state unsupported claims"); (3) Bắt buộc phân tích <strong>điểm gãy phép so sánh (Analogy Breakpoint)</strong>; (4) Thiết lập bước tự kiểm tra (<strong>Verification Step &lt;check&gt;</strong>) tính lại số liệu trước khi xuất.
+    </div>
+
+    <h3>Minh chứng so sánh đầu ra thực tế (Basic vs. Advanced)</h3>
+    <div class="fig-grid-2">
+      <figure class="tall"><img src="assets/images/b3/01-basic-summary.png" /><figcaption><strong>3.1 (Basic — Tóm tắt):</strong> 2 đoạn tổng quan, thiếu số liệu &amp; trích mục</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b3/02-advanced-summary.png" /><figcaption><strong>3.2 (Advanced — Tóm tắt):</strong> Research Question, Claims + Evidence + LaTeX</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b3/03-basic-mo-theory.png" /><figcaption><strong>3.3 (Basic — MO Theory):</strong> 4 gạch đầu dòng nhận biết sơ lược</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b3/04-advanced-mo-theory-math.png" /><figcaption><strong>3.4 (Advanced — MO Theory):</strong> Định thức thế kỷ LCAO &amp; ví dụ giải tay H<sub>2</sub><sup>+</sup></figcaption></figure>
+    </div>
+    <p style="font-size:8pt; color:#526277;"><em>Tệp gốc đính kèm:</em> <span style="font-family:Consolas;">B3_BaoCao_PhanTich_PromptEngineering.pdf</span> (2tr) &amp; <span style="font-family:Consolas;">B3_PhuLuc_MinhChung_Prompt.pdf</span> (24tr).</p>
+  </section>
+
+  <!-- ================= PHẦN II.4: BÀI 4 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.4 · BÀI 4 — SỬ DỤNG CÔNG CỤ HỢP TÁC TRỰC TUYẾN CHO DỰ ÁN NHÓM</h2>
+      <span>Bài tập 3 · Mục 4.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu &amp; Vai trò cá nhân:</strong> Ứng dụng công cụ hợp tác trực tuyến điều phối dự án nhóm 2 (<em>VNU1001_QHT14</em>) lập kế hoạch <strong>Chuyến đi trải nghiệm nhân Ngày Văn hóa Việt Nam 24/11/2026</strong> (Bảo tàng Dân tộc học Việt Nam &amp; Văn Miếu – Quốc Tử Giám). Vai trò cá nhân: <strong>Trưởng nhóm / Điều phối dự án</strong>.
+    </div>
+
+    <h3>Hệ sinh thái công cụ &amp; Bảng phân công 5 thành viên Nhóm 2</h3>
+    <table>
+      <thead>
+        <tr><th>Thành viên</th><th>Vai trò / Thẻ Trello</th><th>Nhiệm vụ &amp; Checklist phụ trách</th><th>Công cụ phối hợp</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Lê Đức Phát (26000576)</strong></td><td><strong>Trưởng nhóm / Điều phối</strong></td><td>Lập kế hoạch tổng thể, khởi tạo bảng Trello <em>"Nhiệm vụ 24/11"</em>, gán thẻ/checklist (11–14/11/2026), đôn đốc tiến độ và nghiệm thu chung.</td><td>Trello · Zalo · Google Drive</td></tr>
+        <tr><td>Tạ Hữu Phong</td><td>Thẻ <em>Tài Chính</em></td><td>Ước tính chi phí toàn chuyến đi, tính tiền mỗi người đóng và lập danh sách vật dụng.</td><td>Trello · Google Docs</td></tr>
+        <tr><td>Mai Đức Phát</td><td>Thẻ <em>Khảo sát</em></td><td>Lập danh sách địa điểm, bảng so sánh chi phí – khoảng cách, bình chọn chốt phương án &amp; lịch trình.</td><td>Trello (nhãn bình chọn)</td></tr>
+        <tr><td>Nguyễn Đông Phát</td><td>Thẻ <em>Nội Dung</em> (100% ✓)</td><td>Đề xuất hoạt động văn hóa trải nghiệm và hoàn thiện tệp <span style="font-family:Consolas;">Nội dung dự án.docx</span>.</td><td>Trello · Zalo</td></tr>
+        <tr><td>Ninh Phạm Phúc</td><td>Thẻ <em>Lưu trữ</em> (Hoàn tất ✓)</td><td>Ghi nhận tiến trình hoạt động nhóm và tổng hợp tập trung toàn bộ hồ sơ lên Google Drive.</td><td>Trello · Google Drive</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Minh chứng vận hành bảng Trello "Nhiệm vụ 24/11" &amp; Nhóm Zalo</h3>
+    <div class="fig-grid-2">
+      <figure class="tall"><img src="assets/images/b4/trello-noidung.png" /><figcaption><strong>4.1:</strong> Thẻ Trello <em>Nội Dung</em> — 100% hoàn thành &amp; log điều phối của Le Duc Phat</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b4/trello-taichinh.png" /><figcaption><strong>4.2:</strong> Thẻ Trello <em>Tài Chính</em> — Checklist dự trù kinh phí &amp; gán Tạ Phong</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b4/trello-khaosat.png" /><figcaption><strong>4.3:</strong> Thẻ Trello <em>Khảo sát</em> — Nhãn "Bình chọn chốt phương án"</figcaption></figure>
+      <figure class="tall"><img src="assets/images/b4/zalo-nhom2.png" /><figcaption><strong>4.4:</strong> Nhóm Zalo <em>VNU1001_QHT14_Nhóm 2</em> — Đồng bộ DOCX, Docs &amp; Drive</figcaption></figure>
+    </div>
+    <p style="font-size:8pt; color:#526277;"><em>Tệp gốc đính kèm:</em> <span style="font-family:Consolas;">assets/docs/B4_BaoCaoCaNhan_HopTacTrucTuyen_LeDucPhat.pdf</span> (5 trang).</p>
+  </section>
+
+  <!-- ================= PHẦN II.5: BÀI 5 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.5 · BÀI 5 — SÁNG TẠO NỘI DUNG VỚI AI TẠO SINH</h2>
+      <span>Bài tập 2 · Mục 5.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu:</strong> Phối hợp 3 công cụ AI tạo sinh (<strong>Claude, ChatGPT / ChatGPT Images, Google Gemini</strong>) qua quy trình 4 bước (V0→V3) để hoàn thiện infographic khổ dọc 1080×1920 px <strong>"Cà phê Việt Nam: Từ hạt đến ly"</strong>, có kiểm chứng thủ công mọi số liệu và khai báo minh bạch theo Luật AI 134/2025/QH15.
+    </div>
+
+    <div class="poster-row">
+      <div class="poster-box">
+        <img src="assets/images/b5/infographic-ca-phe-viet-nam.png" alt="Infographic Cà phê Việt Nam" />
+        <div class="poster-cap">Sản phẩm cuối V3 (1080×1920 px)</div>
+      </div>
+
+      <div>
+        <h3 style="margin-top:0;">Quy trình 4 phiên bản (V0 → V3)</h3>
+        <ol>
+          <li><strong>V0 (Nháp văn bản — Prompt T1):</strong> Gửi cùng prompt giới hạn 40 chữ/phần, yêu cầu gắn <span style="font-family:Consolas;">[CẦN KIỂM CHỨNG]</span> cho Claude, ChatGPT và Gemini.</li>
+          <li><strong>V1 (Kiểm chứng số liệu gốc):</strong> Phát hiện lệch kỳ giữa ChatGPT (8,5 tỷ USD niên vụ 10/2025–9/2026 theo VICOFA) và Claude (<strong>8,92 tỷ USD / ~1,6 triệu tấn</strong> năm 2025 theo Cục Hải quan), trong khi Gemini né số liệu. Tôi đối chiếu trực tiếp Hải quan/FAOSTAT/Ipsos/Michelin Guide và chọn số liệu năm 2025.</li>
+          <li><strong>V2 (Minh họa phin &amp; Dựng bố cục):</strong> Thực nghiệm bác bỏ giả thuyết AI vẽ sai chiếc phin; tối ưu prompt tiếng Anh I2 mô tả chi tiết cấu tạo phin, mã màu kem–nâu (<span style="font-family:Consolas;">#F3E9DC, #3B2418</span>), không chữ để tạo vector phẳng sạch, sau đó dựng bố cục V2 trên Claude.</li>
+          <li><strong>V3 (Hoàn thiện thủ công &amp; Đạo đức):</strong> Biên tập lại giọng văn, loại bỏ ảnh có bản quyền từ vietnamairlines.com do ChatGPT tự chèn, đối chiếu số liệu và gắn nhãn minh bạch AI ở chân trang.</li>
+        </ol>
+
+        <h3>Phân bổ tỷ lệ đóng góp (AI ~45% · Cá nhân ~55%)</h3>
+        <table>
+          <thead><tr><th>Thành phần</th><th>Phần AI</th><th>Phần cá nhân</th><th>% AI</th></tr></thead>
+          <tbody>
+            <tr><td>Nội dung chữ</td><td>3 bản nháp V0</td><td>Chọn ý, kiểm chứng, viết lại</td><td>~35%</td></tr>
+            <tr><td>Minh họa phin</td><td>Sinh ảnh I2</td><td>Sửa prompt I1→I2, chọn, hậu kỳ</td><td>~70%</td></tr>
+            <tr><td>Bố cục &amp; màu</td><td>Khung V2 (Claude)</td><td>Bảng màu, cấu trúc, hoàn thiện V3</td><td>~55%</td></tr>
+            <tr style="font-weight:700; background:#ebf7f5;"><td>Tổng thể V3</td><td>Tạo phương án</td><td>Kiểm chứng &amp; quyết định (~55%)</td><td>~45%</td></tr>
+          </tbody>
+        </table>
+
+        <div class="box-gold" style="margin-bottom:0;">
+          <strong>Kết luận rút ra:</strong> AI tạo phương án cực nhanh nhưng là nguồn dữ kiện kém tin cậy (mỗi công cụ sai một kiểu: lẫn kỳ số liệu, né số, tự chèn ảnh bản quyền). Chốt cấu trúc 5 phần trước khi dựng bố cục giúp sản phẩm giữ vững ý đồ người làm.
+        </div>
+      </div>
+    </div>
+    <p style="font-size:8pt; color:#526277; margin-top:7px;"><em>Tệp gốc đính kèm:</em> <span style="font-family:Consolas;">B5_Infographic_CaPheVietNam.pdf</span> &amp; <span style="font-family:Consolas;">B5_BaoCao_UngDungAITaoSinh_CaPheVietNam.pdf</span> (17 trang).</p>
+  </section>
+
+  <!-- ================= PHẦN II.6: BÀI 6 ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.6 · BÀI 6 — SỬ DỤNG AI CÓ TRÁCH NHIỆM TRONG HỌC TẬP &amp; NGHIÊN CỨU</h2>
+      <span>Bài tập 4 · Mục 6.4</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Mục tiêu &amp; Nền tảng nghiên cứu:</strong> Đối chiếu khung pháp lý <strong>Thông tư 49/2026/TT-BGDĐT</strong> (hiệu lực 15/8/2026, 6 nhóm hành vi vi phạm), <strong>QĐ 2793/QyĐ-ĐHYHN</strong> (3 mức, trần 30% AI), <strong>RMIT Việt Nam</strong> và <strong>UNESCO (2023)</strong>; thực hành bài luận 600 từ <em>"Học ít mà nhớ lâu"</em> qua 3 lượt prompt phản biện (AI ~10%, 0% sao chép, kiểm chứng 5 công trình gốc); từ đó xây dựng <strong>Bộ 7 nguyên tắc cá nhân</strong> và <strong>Infographic Liêm chính</strong>.
+    </div>
+
+    <div class="poster-row">
+      <div class="poster-box">
+        <img src="assets/images/b6/infographic-ai-co-trach-nhiem.png" alt="Infographic Sử dụng AI có trách nhiệm" />
+        <div class="poster-cap">Infographic gốc (2400×3600 px)</div>
+      </div>
+
+      <div>
+        <h3 style="margin-top:0;">Bộ 7 nguyên tắc cá nhân về sử dụng AI có trách nhiệm</h3>
+        <div class="principles-list">
+          <div class="p-card"><strong>1. Học trước, hỏi AI sau:</strong> Tự đọc, lập dàn ý trước khi mở AI; prompt luôn ghi "không làm hộ" để giữ khó khăn có lợi (Bjork, 1994).</div>
+          <div class="p-card"><strong>2. Hỏi luật trước khi dùng:</strong> Ghi rõ mức cho phép (AIAS / QĐ 2793) lên đầu bài; tuyệt đối không dùng khi cấm.</div>
+          <div class="p-card"><strong>3. Ý tưởng cốt lõi là của tôi:</strong> Không dán nguyên văn AI; tự đặt trần <strong>≤ 20%</strong> (chặt hơn mức 30% của trường).</div>
+          <div class="p-card"><strong>4. Không tin – phải kiểm chứng:</strong> Lập bảng đối chiếu 100% nguồn gốc; không trích dẫn AI như nguồn tri thức.</div>
+          <div class="p-card"><strong>5. Minh bạch và lưu vết:</strong> Khai báo công cụ theo APA 7 cuối bài và lưu lịch sử prompt đến khi có điểm cuối kỳ.</div>
+          <div class="p-card"><strong>6. Bảo vệ dữ liệu &amp; quyền người khác:</strong> Không nạp dữ liệu cá nhân, bài của bạn học hay tài liệu mật vào AI.</div>
+          <div class="p-card" style="grid-column: 1 / -1;"><strong>7. Tự kiểm tra năng lực thực chất:</strong> Trước khi nộp luôn tự hỏi <em>"Không có AI, tôi có giải thích và bảo vệ được từng câu khi vấn đáp không?"</em> — định kỳ làm bài không AI để tránh giảm 17% điểm thi như Bastani et al. (2025, <em>PNAS</em>) cảnh báo.</div>
+        </div>
+
+        <h3>Phân tích phản biện nổi bật từ báo cáo 23 trang</h3>
+        <ul>
+          <li><strong>Hạn chế bộ phát hiện AI:</strong> Dẫn chứng Liang et al. (2023) chỉ ra công cụ phát hiện GPT gắn nhầm &gt;61% bài luận TOEFL của người không bản ngữ; kiến nghị kết hợp lịch sử prompt và vấn đáp thay vì chỉ căn cứ chỉ số %.</li>
+          <li><strong>Phân biệt 2 lớp ghi nhận:</strong> Tách bạch <em>Lớp nguồn tri thức</em> (chỉ trích dẫn bài báo gốc đã đọc) với <em>Lớp công cụ</em> (khai báo AI theo chuẩn APA 7).</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:8pt; color:#526277; margin-top:7px;"><em>Tệp gốc đính kèm:</em> <span style="font-family:Consolas;">B6_BaoCao_SuDungAICoTrachNhiem.pdf</span> (23 trang) &amp; <span style="font-family:Consolas;">infographic-ai-co-trach-nhiem.png</span>.</p>
+  </section>
+
+  <!-- ================= PHẦN II.7: BÀI 7 (MỞ RỘNG CHUYÊN NGÀNH) ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN II.7 · BÀI 7 (MỞ RỘNG CHUYÊN NGÀNH) — TỔNG QUAN TÀI LIỆU AI (ELICIT &amp; CONSENSUS)</h2>
+      <span>Ứng dụng Chuyên ngành KHVL</span>
+    </div>
+
+    <div class="box-teal">
+      <strong>Đề tài &amp; Mục tiêu:</strong> Ứng dụng công cụ AI nghiên cứu khoa học (<strong>Elicit &amp; Consensus</strong>) kết hợp bộ quy tắc thẩm định đã học để tổng quan định lượng <strong>6 công trình thực nghiệm bình duyệt (2015–2025)</strong> về <em>Vật liệu composite Silicon/Graphene làm điện cực âm (Anode) cho pin Lithium-ion</em>, giải quyết bài toán giãn nở thể tích 300–400% và ổn định lớp SEI.
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Tác giả &amp; Tạp chí</th><th>Kiến trúc vật liệu</th><th>Dung lượng riêng &amp; ICE</th><th>Độ bền chu kỳ</th><th>Cơ chế &amp; Đánh đổi chính</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Son et al. (2015)</strong><br/><em>Nature Commun.</em></td><td>CVD graphene đa lớp không pha SiC (CH₄/CO₂)</td><td>2.340 mAh g⁻¹; <strong>ICE 83,0%</strong>; full-cell 972 Wh L⁻¹</td><td>Giữ ~92,8% / 200 ck</td><td>Graphene trượt linh hoạt đệm giãn nở; CVD nhiệt độ cao tốn kém.</td></tr>
+        <tr><td><strong>Li et al. (2016)</strong><br/><em>Nature Energy</em></td><td>Lồng graphene bọc hạt Si vi mô 1–3 μm</td><td>~3.300 mAh g⁻¹ (C/20); <strong>ICE 93,2%</strong></td><td>Giữ ~85% / 300 ck; full-cell 90% / 100 ck</td><td>Lồng giam mảnh vỡ Si, ổn định SEI; nhiều công đoạn (mạ Ni, ăn mòn acid).</td></tr>
+        <tr><td><strong>Palumbo et al. (2019)</strong><br/><em>ACS Appl. Energy Mater.</em></td><td>Dị thể phân lớp FLG/Si (phối trộn bùn 1:1:1)</td><td>~2.300 mAh g⁻¹; CE ổn định ~99%</td><td>Giữ ~92% / 300 ck; 1.000 mAh g⁻¹ @ 3,5 A g⁻¹</td><td>Dễ mở rộng công nghiệp; tỷ lệ FLG/PAA cao làm giảm dung lượng toàn cực.</td></tr>
+        <tr><td><strong>She et al. (2021)</strong><br/><em>ACS Omega</em></td><td>Vỏ rGO nhàu sấy phun + lớp bịt cpDOPA</td><td>1.672 mAh g⁻¹; nâng ICE 57,2% → <strong>76,3%</strong></td><td>Giữ 1.038 mAh g⁻¹ / 200 ck @ 1,0 A g⁻¹</td><td>cpDOPA giảm SEI dư thừa; ICE vẫn thấp hơn chuẩn thương mại (&gt;85%).</td></tr>
+        <tr><td><strong>Shao et al. (2021)</strong><br/><em>Materials</em></td><td>Lõi–vỏ rỗng 3D tự đứng Si/void/rGO</td><td>Xả đầu 3.742,2 mAh g⁻¹; ICE thấp</td><td>Giữ 1.129,2 mAh g⁻¹ / 200 ck</td><td>Không cần chất kết dính/lá Cu; dùng acid HF độc &amp; mật độ nén thấp.</td></tr>
+        <tr><td><strong>Yu et al. (2025)</strong><br/><em>Small</em></td><td>Lắng đọng Si pha nước trên graphene 3D-VG</td><td>1.200,7 mAh g⁻¹; <strong>ICE 83,0%</strong></td><td><strong>Giữ 77,9% sau 3.000 ck @ 5,0 C</strong></td><td>Quy trình pha nước xanh (không SiH₄); cần thử thêm pin toàn phần tải cao.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2">
+      <div class="box">
+        <h4 style="margin-top:0;">4 Phát hiện tổng hợp khoa học</h4>
+        <ol style="margin-bottom:0;">
+          <li><strong>Kiến trúc khoảng trống đệm &amp; giao diện</strong> quyết định tuổi thọ (đạt tới 3.000 chu kỳ ở 5,0 C).</li>
+          <li><strong>Đánh đổi hạt nano – ICE:</strong> Nano rỗng cho dung lượng đầu lớn nhưng ICE ≤76,3%, còn hạt vi mô bọc lồng đạt ICE 93,2%.</li>
+          <li><strong>Xu hướng tổng hợp xanh:</strong> Chuyển dịch từ CVD/HF sang phối trộn bùn, sấy phun và lắng đọng pha nước.</li>
+          <li><strong>Khoảng trống thương mại:</strong> 4/6 công trình mới đo half-cell; cần kết hợp bịt giao diện và tiền-lithium hóa để đạt ICE &gt;90% trên full-cell.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h4 style="margin-top:0;">Giá trị bổ sung của Bài 7 cho Portfolio</h4>
+        <p style="margin-bottom:5px;">Việc tích hợp Bài 7 khẳng định khả năng <strong>chuyển hóa trực tiếp</strong> kỹ năng của học phần VNU1001 vào nghiên cứu chuyên sâu ngành Khoa học Vật liệu.</p>
+        <p style="margin-bottom:0; text-align:left;"><strong>Tệp gốc đính kèm:</strong><br/><span style="font-family:Consolas; font-size:7.6pt; word-break:break-all;">assets/docs/B7_BaoCao_TongQuan_SiGraphene_Anode.pdf</span> (2 trang, 6 TLTK chuẩn có DOI đầy đủ).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PHẦN III: TRANG TỔNG KẾT & LIÊM CHÍNH ================= -->
+  <section class="page-break">
+    <div class="part-banner">
+      <h2>PHẦN III · TRANG TỔNG KẾT, CHIÊM NGHIỆM &amp; LIÊM CHÍNH HỌC THUẬT</h2>
+      <span>Trang 3 · Tổng kết</span>
+    </div>
+
+    <h3>1. Trải nghiệm và cảm nhận cá nhân về quá trình thực hiện dự án Portfolio</h3>
+    <p>Hành trình hoàn thành 7 bài tập thành phần và biên tập lại thành một Portfolio kỹ thuật số hoàn chỉnh đã giúp tôi chuyển dịch từ tâm thế "người dùng phần mềm rời rạc" sang <strong>"người học chủ động làm chủ quy trình số và AI"</strong>. Khi tự tay rà soát lại toàn bộ tư liệu từ Bài 1 đến Bài 7 để trình bày mạch lạc cho người đọc, tôi nhận ra giá trị lớn nhất của môn học không nằm ở việc thuộc thao tác một công cụ cụ thể (vì công cụ luôn thay đổi), mà nằm ở <em>tư duy hệ thống, năng lực kiểm chứng nguồn gốc và kỷ luật đạo đức học thuật</em>.</p>
+
+    <h3>2. Những kiến thức và kỹ năng quan trọng nhất đã học được</h3>
+    <table>
+      <thead><tr><th>Trụ cột năng lực</th><th>Kiến thức &amp; Kỹ năng cốt lõi đã lĩnh hội</th><th>Giá trị ứng dụng lâu dài</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Quản trị &amp; Hợp tác số</strong> (B1, B4)</td><td>Phân cấp thư mục tối ưu, quy tắc đặt tên tệp không dấu theo phiên bản; điều phối dự án nhóm bằng Trello, Zalo và Google Drive.</td><td>Tổ chức dữ liệu thực nghiệm (XRD, SEM, biểu đồ pin) và phối hợp hiệu quả trong nhóm NCKH.</td></tr>
+        <tr><td><strong>Khai thác &amp; Thẩm định</strong> (B2, B7)</td><td>Toán tử tìm kiếm nâng cao; đánh giá 20 nguồn theo thang 25 điểm; trích xuất bảng định lượng bằng Elicit &amp; Consensus.</td><td>Sàng lọc nhanh tài liệu bình duyệt quốc tế và phát hiện xung đột lợi ích hoặc tranh cãi khoa học.</td></tr>
+        <tr><td><strong>Prompt &amp; Sáng tạo AI</strong> (B3, B5)</td><td>Kỹ thuật Structured XML Prompt, Chain-of-Thought, Analogy Breakpoint, bước tự kiểm tra; quy trình sáng tạo lặp V0–V3 đa mô hình.</td><td>Khai thác AI làm người phản biện khoa học và hỗ trợ thiết kế poster / graphical abstract chất lượng cao.</td></tr>
+        <tr><td><strong>Liêm chính học thuật</strong> (B6)</td><td>Thông tư 49/2026/TT-BGDĐT, QĐ 2793, thang AIAS 5 mức, tách bạch trích dẫn nguồn gốc &amp; khai báo công cụ APA 7.</td><td>Bảo vệ năng lực tư duy thật, phòng tránh đạo văn/trích dẫn "ma" suốt bậc đại học và nghiên cứu sau này.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2">
+      <div class="box">
+        <h4 style="margin-top:0;">3. Những điểm tâm đắc nhất</h4>
+        <ul style="margin-bottom:0;">
+          <li>Gắn trực tiếp kỹ năng số vào đúng chuyên ngành Khoa học Vật liệu (vật liệu nano lượng tử B2, MO Theory B3, anode Si/Graphene B7).</li>
+          <li>Giữ vững tinh thần phản biện khoa học: sẵn sàng hạ hạng bài báo <em>Nature</em> khi có tranh cãi (B2), thừa nhận giả thuyết vẽ phin sai (B5) và tự đặt trần AI ≤20% (B6).</li>
+          <li>Hoàn thiện hai Infographic thực chiến sắc nét cùng Portfolio song song dạng Website và PDF lưu trữ.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4 style="margin-top:0;">4. Thách thức đã gặp &amp; Cách vượt qua</h4>
+        <ul style="margin-bottom:0;">
+          <li><strong>Chống ảo giác &amp; lệch kỳ số liệu AI:</strong> Khắc phục bằng bảng kiểm chứng thủ công với Hải quan, VICOFA, Google Scholar và văn bản gốc (tốn gấp 6–8 lần thời gian gõ prompt nhưng đảm bảo chính xác 100%).</li>
+          <li><strong>Điều phối tiến độ nhóm trực tuyến:</strong> Kết hợp Trello cố định checklist và Zalo nhắc mốc để chốt đủ sản phẩm 5 thành viên.</li>
+          <li><strong>Thống nhất 7 bài đa định dạng:</strong> Chuẩn hóa tên tệp ASCII, trích xuất minh chứng trực quan và tổ chức theo khung 4 phần nhất quán.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="box-teal avoid-break" style="border: 1.5px solid #0f2342; border-left: 5px solid #0f2342; background: #f8fbff; margin-top: 8px;">
+      <h4 style="margin-top:0; color:#0f2342;">5. TUYÊN BỐ LIÊM CHÍNH HỌC THUẬT &amp; KHAI BÁO SỬ DỤNG AI (THEO THÔNG TƯ 49/2026/TT-BGDĐT &amp; APA 7)</h4>
+      <p style="margin-bottom:5px;">Tôi — <strong>Lê Đức Phát (MSSV: 26000576)</strong> — cam đoan toàn bộ 7 dự án thành phần và nội dung tổng hợp trong hồ sơ Portfolio này là kết quả học tập, nghiên cứu, kiểm chứng và biên tập thực tế của bản thân trong học phần <strong>VNU1001_QHT14</strong>.</p>
+      <ul style="margin-bottom:5px;">
+        <li><strong>Khai báo sử dụng AI trong các bài thành phần:</strong> Đã khai báo đầy đủ tỷ lệ, công cụ, phiên bản và lưu nhật ký prompt trong từng báo cáo gốc (Bài 3: thử nghiệm so sánh prompt; Bài 5: Claude, ChatGPT Images, Gemini — ước tính 45% AI / 55% cá nhân; Bài 6: Claude hỗ trợ phản biện &amp; rà soát — ước tính ~10% chịu ảnh hưởng, 0% sao chép nguyên văn; Bài 7: Elicit &amp; Consensus hỗ trợ truy vấn và trích xuất bảng từ 6 bài báo gốc).</li>
+        <li><strong>Khai báo hỗ trợ kỹ thuật dựng Portfolio:</strong> Công cụ AI hỗ trợ kỹ thuật thiết kế giao diện web tĩnh HTML/CSS/JS và dàn trang PDF từ chính tư liệu B1–B7 của tôi; mọi dữ liệu, số liệu, minh chứng và nhận định đã được tôi kiểm tra đối chiếu và chịu hoàn toàn trách nhiệm học thuật.</li>
+        <li><strong>Ghi nhận công cụ (APA 7):</strong> Anthropic (2026), <em>Claude</em>; OpenAI (2026), <em>ChatGPT &amp; ChatGPT Images</em>; Google (2026), <em>Gemini</em>; Elicit &amp; Consensus (2026). Không trích dẫn AI như nguồn tri thức sơ cấp.</li>
+      </ul>
+      <div style="text-align:right; font-weight:700; color:#0f2342; font-size:8.6pt;">Hà Nội, tháng 12/2026 — Sinh viên ký tên: Lê Đức Phát (26000576)</div>
+    </div>
+
+    <div class="avoid-break" style="margin-top: 12px;">
+      <h3>Phụ lục · Danh mục đầy đủ tệp sản phẩm &amp; minh chứng lưu trữ trên Website Portfolio</h3>
+      <table>
+        <thead><tr><th>Bài</th><th>Tên tệp sản phẩm gốc đính kèm</th><th>Định dạng &amp; Quy mô</th></tr></thead>
+        <tbody>
+          <tr><td><strong>B1</strong></td><td><span style="font-family:Consolas;">assets/images/b1/01..11-*.png</span></td><td>11 ảnh chụp màn hình quá trình quản trị tệp &amp; khôi phục Recycle Bin</td></tr>
+          <tr><td><strong>B2</strong></td><td><span style="font-family:Consolas;">assets/docs/B2_DanhGiaNguonTin_VatLieuNanoLuongTu.pdf</span></td><td>PDF · 15 trang (20 nguồn, điểm mạnh/yếu, TLTK Harvard)</td></tr>
+          <tr><td><strong>B3</strong></td><td><span style="font-family:Consolas;">B3_BaoCao_PhanTich_PromptEngineering.pdf</span> &amp; <span style="font-family:Consolas;">B3_PhuLuc_MinhChung_Prompt.pdf</span></td><td>2 PDF (2 trang phân tích + 24 trang minh chứng) &amp; 5 ảnh so sánh</td></tr>
+          <tr><td><strong>B4</strong></td><td><span style="font-family:Consolas;">assets/docs/B4_BaoCaoCaNhan_HopTacTrucTuyen_LeDucPhat.pdf</span></td><td>PDF · 5 trang + 4 ảnh thẻ Trello &amp; 1 ảnh Zalo Nhóm 2</td></tr>
+          <tr><td><strong>B5</strong></td><td><span style="font-family:Consolas;">B5_Infographic_CaPheVietNam.pdf</span> &amp; <span style="font-family:Consolas;">B5_BaoCao_UngDungAITaoSinh_CaPheVietNam.pdf</span></td><td>Infographic V3 (1080×1920 px) &amp; Báo cáo 17 trang (Phụ lục A–C)</td></tr>
+          <tr><td><strong>B6</strong></td><td><span style="font-family:Consolas;">B6_BaoCao_SuDungAICoTrachNhiem.pdf</span> &amp; <span style="font-family:Consolas;">infographic-ai-co-trach-nhiem.png</span></td><td>PDF · 23 trang (7 bảng, 2 hình, 17 TLTK) &amp; Infographic 2400×3600 px</td></tr>
+          <tr><td><strong>B7</strong></td><td><span style="font-family:Consolas;">assets/docs/B7_BaoCao_TongQuan_SiGraphene_Anode.pdf</span></td><td>PDF · 2 trang (Tổng quan 6 công trình Si/Graphene 2015–2025)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</body>
+</html>
